@@ -21,9 +21,9 @@
         "@tsconfig/vite-react": "^3.4.0",
         "@types/react": "^18.0.17",
         "@types/react-dom": "^18.0.6",
-        "@vitejs/plugin-react": "^2.0.1",
+        "@vitejs/plugin-react": "^6.3.0",
         "typescript": "^4.6.4",
-        "vite": "^3.0.7",
+        "vite": "^8.4.0",
         "vite-tsconfig-paths": "^5.1.4"
     }
 }
